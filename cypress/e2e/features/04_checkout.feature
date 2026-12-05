@@ -5,6 +5,7 @@ Funcionalidade: Finalização de Compra - Checkout (Com Page Objects e cy.task)
     Dado que iniciei o checkout usando o perfil "valido" com o produto "Sauce Labs Backpack"
 
   # Ao vivo
+  @task
   Cenário: Finalizar compra com sucesso buscando CEP real na API via cy.task
     Quando preencho os dados de entrega buscando o CEP real "58038000" para o cliente "Angelo"
     E confirmo a finalização do pedido no resumo
